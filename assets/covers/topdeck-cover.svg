@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgTD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="100%" stop-color="#141b29"/>
+    </linearGradient>
+    <pattern id="gridTD" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(147,197,253,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgTD)"/>
+  <rect width="800" height="500" fill="url(#gridTD)"/>
+
+  <!-- MacBook Top Edge & Camera Notch -->
+  <rect x="96" y="76" width="608" height="348" rx="18" fill="#0d1117" stroke="rgba(147,197,253,0.32)" stroke-width="1.5"/>
+  <path d="M 330 76 L 470 76 L 458 102 Q 454 108 446 108 L 354 108 Q 346 108 342 102 Z" fill="#05070a"/>
+  <circle cx="400" cy="91" r="4" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+
+  <!-- Expanded Topdeck Dynamic Notch Strip -->
+  <rect x="172" y="108" width="456" height="176" rx="22" fill="#05070a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <rect x="194" y="128" width="132" height="136" rx="14" fill="#111827" stroke="rgba(137,240,196,0.28)"/>
+  <text x="210" y="152" fill="#89f0c4" font-family="monospace" font-size="10">HOME</text>
+  <text x="210" y="176" fill="#edf5ed" font-family="sans-serif" font-weight="600" font-size="13">Focus Timer</text>
+  <text x="210" y="202" fill="#d8ff3e" font-family="monospace" font-weight="700" font-size="22">24:59</text>
+  <rect x="210" y="222" width="98" height="24" rx="12" fill="rgba(216,255,62,0.16)"/>
+  <text x="259" y="238" text-anchor="middle" fill="#d8ff3e" font-family="monospace" font-size="10">ACTIVE</text>
+
+  <rect x="342" y="128" width="132" height="136" rx="14" fill="#111827" stroke="rgba(147,197,253,0.28)"/>
+  <text x="358" y="152" fill="#93c5fd" font-family="monospace" font-size="10">ON-DEVICE AI</text>
+  <text x="358" y="176" fill="#edf5ed" font-family="sans-serif" font-weight="600" font-size="13">Assistant</text>
+  <text x="358" y="200" fill="#9daaa4" font-family="monospace" font-size="10">Apple Intel.</text>
+  <rect x="358" y="222" width="98" height="24" rx="12" fill="rgba(147,197,253,0.16)"/>
+  <text x="407" y="238" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="10">⌃⌥D SPEAK</text>
+
+  <rect x="490" y="128" width="118" height="136" rx="14" fill="#111827" stroke="rgba(196,181,253,0.28)"/>
+  <text x="506" y="152" fill="#c4b5fd" font-family="monospace" font-size="10">CAPTURE</text>
+  <text x="506" y="176" fill="#edf5ed" font-family="sans-serif" font-weight="600" font-size="13">Agents &amp; UI</text>
+  <text x="506" y="200" fill="#9daaa4" font-family="monospace" font-size="10">macOS 14+</text>
+  <rect x="506" y="222" width="86" height="24" rx="12" fill="rgba(196,181,253,0.16)"/>
+  <text x="549" y="238" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="10">⌃⌥J</text>
+
+  <!-- Shortcut Bar -->
+  <rect x="172" y="310" width="456" height="44" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="337" text-anchor="middle" fill="#9daaa4" font-family="monospace" font-size="11">Swift · Camera-Notch &amp; Menu Bar App · Topdeck 1.2</text>
+</svg>

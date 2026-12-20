@@ -664,7 +664,7 @@ if (termBox) {
   const commands = {
     whoami: 'Jyothi Vaibhav · B.Tech CSE @ New Horizon College of Engineering, Bengaluru (VTU) — web-first & AI builder on macOS.',
     stack: 'Languages: Python 3.14, C, HTML, CSS, JS, SQL · AI & APIs: Gemini API, MCP, OAuth 2.0, Gmail API, n8n, ElevenLabs, GroqCloud, Hugging Face · Cloud: PostgreSQL, AWS Lambda/EventBridge, Netlify.',
-    projects: 'LifeAnchor (ProofGap Engine), MARINE OIL SPILL DETECTION FROM SPACE, Student Attendance Registration (register_student.py), Data Structures Lab Suite in C, Deployed Netlify Web Prototype, AI & Automation Workflows.',
+    projects: 'LifeAnchor (ProofGap Engine), Topdeck for macOS, Student Attendance Registration (register_student.py), AI & Automation Workflows.',
     coursework: 'Web Technologies (25CSE363), Data Structures in C (BST, Circular Queue), Digital Hardware Design.',
     contact: contactSummary,
     help: 'Available commands: whoami, stack, projects, coursework, contact, clear'

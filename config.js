@@ -39,9 +39,8 @@ window.PROFILE_CONFIG = {
   // Verified Project Repository URLs from https://github.com/VaibhavJX
   projectLinks: {
     lifeAnchor: 'https://github.com/VaibhavJX/LifeAnchor',
-    oilSpill: '',
+    topdeck: 'https://github.com/VaibhavJX/topdeck-macos',
     attendance: 'https://github.com/VaibhavJX/automated_AI_attendence_system',
-    cLabs: '',
     workflows: ''
   }
 };
