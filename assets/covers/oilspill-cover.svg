@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071522"/>
+      <stop offset="100%" stop-color="#0d293d"/>
+    </linearGradient>
+    <radialGradient id="radar2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(125,211,252,0.09)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <rect width="800" height="500" fill="url(#grid2)"/>
+
+  <!-- Coastline contour -->
+  <path d="M 0 380 Q 140 340 240 390 T 460 375 T 670 420 L 800 395 L 800 500 L 0 500 Z" fill="#091f2e" stroke="rgba(125,211,252,0.28)" stroke-width="1.5"/>
+  <path d="M 0 425 Q 170 395 290 435 T 550 420 T 800 445" fill="none" stroke="rgba(125,211,252,0.14)" stroke-width="1"/>
+
+  <!-- Satellite Radar Rings -->
+  <circle cx="400" cy="235" r="175" fill="url(#radar2)" stroke="rgba(125,211,252,0.24)" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="235" r="122" fill="none" stroke="rgba(125,211,252,0.32)"/>
+  <circle cx="400" cy="235" r="68" fill="none" stroke="rgba(125,211,252,0.45)"/>
+  <line x1="215" y1="235" x2="585" y2="235" stroke="rgba(125,211,252,0.2)"/>
+  <line x1="400" y1="50" x2="400" y2="420" stroke="rgba(125,211,252,0.2)"/>
+
+  <!-- Detected Oil Slick Anomaly -->
+  <path d="M 355 215 C 378 190 438 198 456 226 C 470 248 438 274 405 268 C 370 262 338 238 355 215 Z" fill="rgba(255,139,89,0.28)" stroke="#ff8b59" stroke-width="2"/>
+  <rect x="336" y="182" width="136" height="100" rx="8" fill="none" stroke="#7dd3fc" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="408" cy="232" r="5" fill="#ff8b59"/>
+
+  <!-- Telemetry HUD -->
+  <rect x="108" y="88" width="184" height="68" rx="10" fill="rgba(7,21,34,0.86)" stroke="rgba(125,211,252,0.32)"/>
+  <text x="124" y="112" fill="#7dd3fc" font-family="monospace" font-size="10">EARTH OBSERVATION</text>
+  <text x="124" y="133" fill="#edf5ed" font-family="monospace" font-size="13">SAR SLICK DETECTED</text>
+
+  <rect x="524" y="88" width="168" height="68" rx="10" fill="rgba(7,21,34,0.86)" stroke="rgba(255,139,89,0.4)"/>
+  <text x="540" y="112" fill="#ff8b59" font-family="monospace" font-size="10">COASTAL ALERT</text>
+  <text x="540" y="133" fill="#edf5ed" font-family="monospace" font-size="13">DEC 2026 REPORT</text>
+</svg>

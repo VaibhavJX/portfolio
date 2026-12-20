@@ -948,3 +948,5 @@ h1 em{background-image:linear-gradient(110deg,#1f7a1f 0%,#0f766e 55%,#4d7c0f 100
   font:400 12.5px/1.6 var(--mono);
 }
 [hidden]{display:none !important}
+.project-visual .visual-chip,.project-visual .visual-caption{z-index:1}
+.project-visual .project-shot{filter:none}

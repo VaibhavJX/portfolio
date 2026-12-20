@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131022"/>
+      <stop offset="100%" stop-color="#201a38"/>
+    </linearGradient>
+    <pattern id="grid6" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(196,181,253,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg6)"/>
+  <rect width="800" height="500" fill="url(#grid6)"/>
+
+  <!-- Node Graph -->
+  <path d="M 248 166 C 310 166 310 250 342 250" fill="none" stroke="#c4b5fd" stroke-width="2.2"/>
+  <path d="M 248 334 C 310 334 310 250 342 250" fill="none" stroke="#89f0c4" stroke-width="2.2"/>
+  <path d="M 476 250 C 510 250 510 166 552 166" fill="none" stroke="#c4b5fd" stroke-width="2.2"/>
+  <path d="M 476 250 C 510 250 510 334 552 334" fill="none" stroke="#89f0c4" stroke-width="2.2"/>
+
+  <!-- Left Input Nodes -->
+  <rect x="96" y="130" width="152" height="72" rx="12" fill="#1a1530" stroke="rgba(196,181,253,0.4)"/>
+  <text x="116" y="158" fill="#c4b5fd" font-family="monospace" font-size="10">FREE-TIER AI</text>
+  <text x="116" y="182" fill="#edf5ed" font-family="sans-serif" font-weight="600" font-size="14">Gemini + Groq</text>
+
+  <rect x="96" y="298" width="152" height="72" rx="12" fill="#1a1530" stroke="rgba(137,240,196,0.4)"/>
+  <text x="116" y="326" fill="#89f0c4" font-family="monospace" font-size="10">LOCAL MODELS</text>
+  <text x="116" y="350" fill="#edf5ed" font-family="sans-serif" font-weight="600" font-size="14">Hugging Face</text>
+
+  <!-- Center Orchestrator -->
+  <rect x="342" y="204" width="134" height="92" rx="16" fill="#251d42" stroke="#c4b5fd" stroke-width="2"/>
+  <text x="409" y="242" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="11">ORCHESTRATOR</text>
+  <text x="409" y="266" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="16">n8n Engine</text>
+
+  <!-- Right Output Nodes -->
+  <rect x="552" y="130" width="152" height="72" rx="12" fill="#1a1530" stroke="rgba(196,181,253,0.4)"/>
+  <text x="572" y="158" fill="#c4b5fd" font-family="monospace" font-size="10">OAUTH 2.0</text>
+  <text x="572" y="182" fill="#edf5ed" font-family="sans-serif" font-weight="600" font-size="14">LinkedIn Auto</text>
+
+  <rect x="552" y="298" width="152" height="72" rx="12" fill="#1a1530" stroke="rgba(137,240,196,0.4)"/>
+  <text x="572" y="326" fill="#89f0c4" font-family="monospace" font-size="10">MACOS SYNC</text>
+  <text x="572" y="350" fill="#edf5ed" font-family="sans-serif" font-weight="600" font-size="14">Cal + 8AM Digest</text>
+</svg>

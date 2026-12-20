@@ -19,7 +19,7 @@ window.PROFILE_CONFIG = {
   linkedinUrl: 'https://www.linkedin.com/in/jyothi-vaibhav-17a697435/',
 
   // Assets (place files inside ./assets/ and set relative paths)
-  headshotPath: './assets/portrait.png',
+  headshotPath: './assets/portrait.jpg',
   resumePdfPath: '', // unset -> button remains hidden until resume PDF is added
 
   // Optional live Spotify presence via Lanyard Discord ID (leave empty "" to show Idle state)

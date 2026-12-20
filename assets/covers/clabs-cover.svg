@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161219"/>
+      <stop offset="100%" stop-color="#241b28"/>
+    </linearGradient>
+    <pattern id="grid4" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,179,142,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg4)"/>
+  <rect width="800" height="500" fill="url(#grid4)"/>
+
+  <!-- Left Panel: Binary Search Tree -->
+  <rect x="86" y="88" width="310" height="324" rx="16" fill="#1b1520" stroke="rgba(255,179,142,0.34)"/>
+  <text x="110" y="122" fill="#ffb38e" font-family="monospace" font-size="11">BINARY SEARCH TREE (C)</text>
+  <line x1="241" y1="168" x2="178" y2="232" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+  <line x1="241" y1="168" x2="304" y2="232" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+  <line x1="178" y1="232" x2="142" y2="298" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+  <line x1="178" y1="232" x2="214" y2="298" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+  <line x1="304" y1="232" x2="340" y2="298" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+
+  <circle cx="241" cy="168" r="22" fill="#ff8b59"/>
+  <text x="241" y="173" text-anchor="middle" fill="#161219" font-family="monospace" font-weight="700" font-size="14">50</text>
+  <circle cx="178" cy="232" r="20" fill="#2a1f30" stroke="#ffb38e" stroke-width="2"/>
+  <text x="178" y="237" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-size="13">30</text>
+  <circle cx="304" cy="232" r="20" fill="#2a1f30" stroke="#ffb38e" stroke-width="2"/>
+  <text x="304" y="237" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-size="13">70</text>
+  <circle cx="142" cy="298" r="18" fill="#2a1f30" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <text x="142" y="303" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-size="12">20</text>
+  <circle cx="214" cy="298" r="18" fill="#2a1f30" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <text x="214" y="303" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-size="12">40</text>
+  <circle cx="340" cy="298" r="18" fill="#2a1f30" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <text x="340" y="303" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-size="12">80</text>
+  <text x="241" y="374" text-anchor="middle" fill="#9daaa4" font-family="monospace" font-size="11">Pre · In · Post-Order · Search</text>
+
+  <!-- Right Panel: Circular Queue MAX 5 -->
+  <rect x="422" y="88" width="292" height="324" rx="16" fill="#1b1520" stroke="rgba(255,179,142,0.34)"/>
+  <text x="446" y="122" fill="#ffb38e" font-family="monospace" font-size="11">CIRCULAR QUEUE (MAX=5)</text>
+  <circle cx="568" cy="242" r="82" fill="none" stroke="rgba(255,179,142,0.28)" stroke-width="18"/>
+  <circle cx="568" cy="242" r="82" fill="none" stroke="#ff8b59" stroke-width="18" stroke-dasharray="95 420" stroke-dashoffset="-12"/>
+  <circle cx="568" cy="160" r="17" fill="#ff8b59"/>
+  <text x="568" y="165" text-anchor="middle" fill="#161219" font-family="monospace" font-weight="700" font-size="11">Q0</text>
+  <circle cx="646" cy="216" r="17" fill="#2a1f30" stroke="#ffb38e" stroke-width="2"/>
+  <text x="646" y="221" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-size="11">Q1</text>
+  <circle cx="616" cy="308" r="17" fill="#2a1f30" stroke="#ffb38e" stroke-width="2"/>
+  <text x="616" y="313" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-size="11">Q2</text>
+  <circle cx="520" cy="308" r="17" fill="#2a1f30" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <text x="520" y="313" text-anchor="middle" fill="#9daaa4" font-family="monospace" font-size="11">Q3</text>
+  <circle cx="490" cy="216" r="17" fill="#2a1f30" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <text x="490" y="221" text-anchor="middle" fill="#9daaa4" font-family="monospace" font-size="11">Q4</text>
+  <text x="568" y="246" text-anchor="middle" fill="#edf5ed" font-family="monospace" font-weight="700" font-size="14">O(1)</text>
+  <text x="568" y="374" text-anchor="middle" fill="#9daaa4" font-family="monospace" font-size="11">Overflow / Underflow Safe</text>
+</svg>

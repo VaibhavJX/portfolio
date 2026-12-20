@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091a1c"/>
+      <stop offset="100%" stop-color="#112f33"/>
+    </linearGradient>
+    <pattern id="grid5" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(94,234,212,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg5)"/>
+  <rect width="800" height="500" fill="url(#grid5)"/>
+
+  <!-- Browser Frame -->
+  <rect x="112" y="84" width="576" height="332" rx="16" fill="#0b1517" stroke="rgba(94,234,212,0.38)" stroke-width="1.5"/>
+  <rect x="112" y="84" width="576" height="44" rx="16" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="140" cy="106" r="5" fill="#ff5f56"/>
+  <circle cx="158" cy="106" r="5" fill="#ffbd2e"/>
+  <circle cx="176" cy="106" r="5" fill="#27c93f"/>
+  <rect x="202" y="94" width="360" height="24" rx="12" fill="rgba(255,255,255,0.06)"/>
+  <text x="382" y="110" text-anchor="middle" fill="#5eead4" font-family="monospace" font-size="11">velvety-moxie-e22551.netlify.app</text>
+  <circle cx="648" cy="106" r="5" fill="#22c55e"/>
+
+  <!-- Web Prototype Wireframe -->
+  <rect x="144" y="156" width="290" height="126" rx="12" fill="#11272a" stroke="rgba(94,234,212,0.28)"/>
+  <rect x="164" y="180" width="90" height="12" rx="6" fill="#5eead4"/>
+  <rect x="164" y="206" width="220" height="18" rx="6" fill="#edf5ed" opacity="0.88"/>
+  <rect x="164" y="236" width="170" height="12" rx="6" fill="#9daaa4" opacity="0.5"/>
+
+  <rect x="452" y="156" width="204" height="126" rx="12" fill="rgba(94,234,212,0.1)" stroke="rgba(94,234,212,0.4)"/>
+  <circle cx="554" cy="219" r="36" fill="none" stroke="#5eead4" stroke-width="2"/>
+  <text x="554" y="224" text-anchor="middle" fill="#5eead4" font-family="monospace" font-weight="700" font-size="14">LIVE</text>
+
+  <rect x="144" y="302" width="160" height="86" rx="10" fill="#11272a" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="320" y="302" width="160" height="86" rx="10" fill="#11272a" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="496" y="302" width="160" height="86" rx="10" fill="#11272a" stroke="rgba(255,255,255,0.14)"/>
+  <text x="224" y="350" text-anchor="middle" fill="#9daaa4" font-family="monospace" font-size="11">HTML5</text>
+  <text x="400" y="350" text-anchor="middle" fill="#9daaa4" font-family="monospace" font-size="11">CSS3</text>
+  <text x="576" y="350" text-anchor="middle" fill="#5eead4" font-family="monospace" font-size="11">NETLIFY</text>
+</svg>
