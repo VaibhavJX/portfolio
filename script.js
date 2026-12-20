@@ -6,6 +6,7 @@ const cfg = window.PROFILE_CONFIG || {};
   const githubUrl = (cfg.githubUrl || '').trim();
   const githubUsername = (cfg.githubUsername || '').trim();
   const linkedinUrl = (cfg.linkedinUrl || '').trim();
+  const instagramUrl = (cfg.instagramUrl || '').trim();
   const headshotPath = (cfg.headshotPath || '').trim();
   const resumePdfPath = (cfg.resumePdfPath || '').trim();
   const gradYear = (cfg.graduationYear || '').trim();
@@ -46,6 +47,7 @@ const cfg = window.PROFILE_CONFIG || {};
     });
   };
   setLinks('[data-config-link="linkedin"]', linkedinUrl);
+  setLinks('[data-config-link="instagram"]', instagramUrl);
   setLinks('[data-config-link="github"]', githubUrl);
   setLinks('[data-config-link="githubRepos"]', githubUrl ? `${githubUrl.replace(/\/$/, '')}?tab=repositories` : '');
 

@@ -17,6 +17,7 @@ window.PROFILE_CONFIG = {
   githubUrl: 'https://github.com/VaibhavJX',
   githubUsername: 'VaibhavJX',
   linkedinUrl: 'https://www.linkedin.com/in/jyothi-vaibhav-17a697435/',
+  instagramUrl: 'https://www.instagram.com/ig.vaibhav_18/',
 
   // Assets (place files inside ./assets/ and set relative paths)
   headshotPath: './assets/portrait.jpg',
